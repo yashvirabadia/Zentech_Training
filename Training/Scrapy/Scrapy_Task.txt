@@ -1,0 +1,14 @@
+https://www.thehindu.com/
+
+Article title
+Article URL
+Author name
+Published date
+Article description
+Article content (where publicly accessible)
+News category
+Featured image URL (where available)
+Use CSS and XPath selectors.
+Export results into JSON and CSV.
+Follow article links to individual detail pages.
+Navigate at least 5 listing pages, where permitted
