@@ -19,3 +19,5 @@ class NewsScraperItem(scrapy.Item):
     content = scrapy.Field()
     category = scrapy.Field()
     imgUrl = scrapy.Field()
+    image_urls = scrapy.Field()
+    images = scrapy.Field()
